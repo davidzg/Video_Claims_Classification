@@ -1,4 +1,4 @@
-# 🛡️ TikTok Claims Classification: Executive Summary
+# TikTok Claims Classification: Executive Summary
 Status: Ready for Production Implementation
 
 Objective: Develop a machine learning system to categorize user-generated content as "claims" or "opinions" to prioritize high-risk videos for human moderation.
