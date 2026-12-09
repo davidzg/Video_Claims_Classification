@@ -1,5 +1,5 @@
 # Data Dictionary
-This project uses a dataset called tiktok_dataset.csv. It contains synthetic data created for this project in partnership with TikTok. 
+This project uses a dataset called ``dataset.csv``. It contains synthetic data created for this project in partnership with TikTok. 
 
 The dataset contains: 
 

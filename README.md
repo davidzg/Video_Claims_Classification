@@ -1,7 +1,7 @@
-# TikTok Claims Classification: Mitigating Misinformation
+# Short Video Claims Classification: Mitigating Misinformation
 
 ## Project Overview
-The goal of this project is to build a machine learning model that helps TikTok identify if a video is a "claim" or an "opinion". By finding claims accurately, the platform can prioritize them for human review and stop misinformation faster.
+The goal of this project is to build a machine learning model that helps a short video platform identify if a video is a "claim" or an "opinion". By finding claims accurately, the platform can prioritize them for human review and stop misinformation faster.
 
 **[Read the Executive Summary for Stakeholders](reports/Executive_Summary.md)**
 
@@ -28,7 +28,7 @@ I analyzed about 19,000 videos to see how engagement metrics (likes, views, shar
 Notebook: [02_Machine_Learning_Classifier_vectorized.ipynb](02_Machine_Learning_Classifier_vectorized.ipynb)
 <!--Notebook: [02_Machine_Learning_Classifier_vectorized.ipynb](https://colab.research.google.com/github/davidzg/TikTok_Claims_Classification/blob/main/02_Machine_Learning_Classifier_vectorized.ipynb)-->
 
-I built a classification model to automate how TikTok detects claims.
+I built a classification model to automate how the short video platform detects claims.
 
 **Modeling Strategy:**
 * I created new features by measuring transcription text length and used CountVectorizer to turn words into numbers.

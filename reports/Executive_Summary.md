@@ -1,10 +1,10 @@
-# TikTok Claims Classification: Executive Summary
+# Short Video Claims Classification: Executive Summary
 Status: Ready for Production Implementation
 
 Objective: Develop a machine learning system to categorize user-generated content as "claims" or "opinions" to prioritize high-risk videos for human moderation.
 
 ## The Problem
-TikTok receives too many daily uploads for humans to check every video manually. Misinformation usually spreads through "claims" rather than "opinions," but the current moderation system treats all videos the same.
+A short-form video platform receives too many daily uploads for humans to check every video manually. Misinformation usually spreads through "claims" rather than "opinions," but the current moderation system treats all videos the same.
 
 * Moderators currently spend about 50% of their time looking at "opinion" videos that do not need fact-checking, which puts a high strain on resources.
 * Claim videos get much higher views and shares than opinions, which means misinformation spreads faster than it can be caught.
