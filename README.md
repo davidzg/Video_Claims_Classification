@@ -7,7 +7,8 @@ The goal of this project is to build a machine learning model that helps TikTok 
 
 ## Project Workflow
 ### 1. Exploratory Data Analysis (EDA) & Data Cleaning
-Notebook: [01_Exploratory_Data_Analysis.ipynb](https://colab.research.google.com/github/davidzg/TikTok_Claims_Classification/blob/main/01_Exploratory_Data_Analysis.ipynb)
+Notebook: [01_Exploratory_Data_Analysis.ipynb](01_Exploratory_Data_Analysis.ipynb)
+<!--Notebook: [01_Exploratory_Data_Analysis.ipynb](https://colab.research.google.com/github/davidzg/TikTok_Claims_Classification/blob/main/01_Exploratory_Data_Analysis.ipynb)-->
 
 
 I analyzed about 19,000 videos to see how engagement metrics (likes, views, shares) relate to the claim status.
@@ -24,7 +25,8 @@ I analyzed about 19,000 videos to see how engagement metrics (likes, views, shar
 
 
 ### 2. Feature Engineering & Machine Learning
-Notebook: [02_Machine_Learning_Classifier_vectorized.ipynb](https://colab.research.google.com/github/davidzg/TikTok_Claims_Classification/blob/main/02_Machine_Learning_Classifier_vectorized.ipynb)
+Notebook: [02_Machine_Learning_Classifier_vectorized.ipynb](02_Machine_Learning_Classifier_vectorized.ipynb)
+<!--Notebook: [02_Machine_Learning_Classifier_vectorized.ipynb](https://colab.research.google.com/github/davidzg/TikTok_Claims_Classification/blob/main/02_Machine_Learning_Classifier_vectorized.ipynb)-->
 
 I built a classification model to automate how TikTok detects claims.
 
